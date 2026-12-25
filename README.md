@@ -125,7 +125,7 @@ Continued use after an updated agreement takes effect constitutes acceptance whe
 **Project:** Tessera Project  
 **Software:** Vebora Linux  
 **Website:** [https://github.com/laplace-daemon14/VeboraMusl-Linux/]  
-**Contact:** [discord:laplace_daempn14]
+**Contact:** [discord:laplace_daemon14]
 
 ---
 
