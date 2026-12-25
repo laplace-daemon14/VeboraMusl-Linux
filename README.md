@@ -24,7 +24,7 @@ Third-party software included in or used by Vebora remains subject to its own li
 
 Vebora project-specific components will be distributed under:
 
-**[VEBORA PROJECT LICENSE — TO BE SELECTED]**
+**[VEBORA PROJECT LICENSE — GPL-3.0]**
 
 Third-party components retain their original licenses. Users must comply with those licenses when using, modifying, or redistributing such components.
 
