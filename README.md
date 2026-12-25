@@ -1,6 +1,7 @@
 
 # VEBORA LINUX
 ## End User License Agreement (EULA)
+<img  height="64" alt="veborapng" src="https://github.com/laplace-daemon14/VeboraMusl-Linux/vebora.png"  alt="vebora" align="middle"/>
 
 **Version:** 1.0  
 **Project:** Tessera Project  
